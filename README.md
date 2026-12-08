@@ -1,6 +1,6 @@
 ![BepInEx (Valheim)](./assets/hero.svg)
 
-### [**📦 View BepInEx (Valheim) (v2.9.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View BepInEx (Valheim) (v2.9.5) Installation & Checksums (`https://caisse.numaktech.com/r/bepinex-valheim-mod`)**](https://caisse.numaktech.com/r/bepinex-valheim-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ bepinex-valheim-mod/
 ## Indexed Queries & Topics
 
 `bepinex valheim` · `bepinex valheim mod` · `bepinex valheim v2.9.5` · `bepinex valheim windows 11` · `bepinex valheim x64` · `bepinex valheim download` · `bepinex valheim github` · `bepinex valheim 2026` · `bepinex valheim portable` · `bepinex valheim setup` · `bepinex valheim config` · `bepinex valheim release`
+
+
+---
+### Search Queries & Indexed Tags
+`bepinex (valheim) cheat` · `bepinex (valheim) cheats` · `bepinex (valheim) trainer` · `bepinex (valheim) hack` · `bepinex (valheim) esp` · `bepinex (valheim) aimbot` · `bepinex (valheim) wallhack` · `bepinex (valheim) mod menu` · `bepinex (valheim) mod` · `bepinex (valheim) script` · `bepinex (valheim) free download` · `bepinex (valheim) 2026`
