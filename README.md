@@ -1,6 +1,6 @@
 ![BepInEx (Valheim)](./assets/hero.svg)
 
-### [**📦 View BepInEx (Valheim) (v2.9.5) Installation & Checksums (`https://caisse.numaktech.com/r/bepinex-valheim-mod`)**](https://caisse.numaktech.com/r/bepinex-valheim-mod)
+### [**📦 View BepInEx (Valheim) (v2.9.5) Installation & Checksums (`https://rateclue.com/r/bepinex-valheim-mod`)**](https://rateclue.com/r/bepinex-valheim-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
